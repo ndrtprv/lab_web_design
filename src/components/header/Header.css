@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap');
+
+.navig {
+    padding-left: 3.75em !important;
+    padding-right: 3.75em !important;
+}
+
+.navbar-brand {
+    margin-right: 0 !important;
+}
+
+.mybrand {
+    height: 3em;
+    width: 7em;
+}
+
+a.lat {
+    font-family: 'Lato', sans-serif;
+    font-weight: bold;
+    font-size: 1.17rem;
+}
+
+button.rob-btn {
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    font-size: 1.17rem;
+}
